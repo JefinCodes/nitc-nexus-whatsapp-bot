@@ -10,7 +10,7 @@ const ACCESS_TOKEN = process.env.ACCESS_TOKEN;
 const PHONE_NUMBER_ID = process.env.PHONE_NUMBER_ID;
 
 app.get("/", (req, res) => {
-    res.send("Backend Running");
+    res.send("NITC Nexus is UP!");
 });
 
 // 🔹 Webhook verification (required by Meta)
